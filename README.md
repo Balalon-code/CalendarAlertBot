@@ -15,13 +15,13 @@ Telegram-бот для автоматических напоминаний о с
 - `/start` – главное меню
 - `/help` – список команд
 - `/connect` – подключить Google Calendar
-- `/history` – показать ближайшие события
+- `/history` – показать последние 10 завершённых встреч
 - `/set_reminder <минуты>` – установить время напоминания (от 1 до 60)
 
 ## Установка и запуск
 
 1. **Клонируйте репозиторий**  
-   `git clone https://github.com/ваш_аккаунт/CalendarAlertBot.git`
+   `https://github.com/Balalon-code/CalendarAlertBot.git`
 
 2. **Создайте виртуальное окружение**  
    `python -m venv .venv`
